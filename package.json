@@ -1,0 +1,53 @@
+{
+  "name": "challenge.ui",
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "ng": "ng",
+    "start": "ng serve",
+    "build": "ng build",
+    "watch": "ng build --watch --configuration development",
+    "test": "jest --runInBand"
+  },
+  "private": true,
+  "dependencies": {
+    "@angular/animations": "^16.2.12",
+    "@angular/common": "^16.2.0",
+    "@angular/compiler": "^16.2.0",
+    "@angular/core": "^16.2.0",
+    "@angular/forms": "^16.2.0",
+    "@angular/platform-browser": "^16.2.0",
+    "@angular/platform-browser-dynamic": "^16.2.0",
+    "@angular/router": "^16.2.0",
+    "@types/jest": "^30.0.0",
+    "devextreme": "24.1.x",
+    "devextreme-angular": "24.1.x",
+    "jest-mock": "^30.0.5",
+    "jest-preset-angular": "^15.0.0",
+    "jspdf": "^3.0.2",
+    "jspdf-autotable": "^5.0.2",
+    "ngx-toastr": "^19.0.0",
+    "rxjs": "~7.8.0",
+    "ts-node": "^10.9.2",
+    "tslib": "^2.3.0",
+    "zone.js": "~0.13.0"
+  },
+  "devDependencies": {
+    "@angular-devkit/build-angular": "^16.2.4",
+    "@angular/cli": "^16.2.4",
+    "@angular/compiler-cli": "^16.2.0",
+    "@babel/core": "^7.28.3",
+    "@babel/preset-env": "^7.28.3",
+    "@types/jasmine": "~4.3.0",
+    "babel-jest": "^30.1.2",
+    "devextreme-cli": "latest",
+    "devextreme-themebuilder": "25.1.4",
+    "jasmine-core": "~4.6.0",
+    "jest": "^29.7.0",
+    "jest-environment-jsdom": "^30.1.2",
+    "jest-fixed-jsdom": "^0.0.10",
+    "karma-coverage": "~2.2.0",
+    "ts-jest": "^29.4.1",
+    "typescript": "~5.1.3"
+  }
+}

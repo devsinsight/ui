@@ -1,0 +1,6 @@
+    <dx-data-grid
+      [dataSource]="accounts"
+      [editing]="{ allowAdding: true, mode: 'form' }"
+      [columns]="columns"
+      (onRowInserted)="onAdd($event)">
+    </dx-data-grid>

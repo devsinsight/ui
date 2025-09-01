@@ -1,0 +1,18 @@
+<dx-data-grid
+      [dataSource]="movements"
+      [editing]="{ allowAdding: true, mode: 'form' }"
+      [columns]="columns"
+      [export]="{ enabled: true, formats: ['pdf', 'xlsx'] }"
+      (onRowInserted)="onAdd($event)"
+      (onExporting)="onExporting($event)"
+      >
+      <dxo-filter-row
+        [visible]="true"
+      ></dxo-filter-row>
+      <dxo-search-panel
+        [visible]="true"
+        [width]="240"
+        [highlightSearchText]="true"
+        placeholder="Search..."
+      ></dxo-search-panel>
+    </dx-data-grid>
